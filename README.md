@@ -10,7 +10,7 @@ GPIO.setup(servo_pin, GPIO.OUT)
 p = GPIO.PWM(servo_pin, 50) # PWM channel at 50 Hz frequency 
 p.start(0) # Zero duty cycle initially 
 app = Flask(  name  ) 
-6  
+
  
  
  
